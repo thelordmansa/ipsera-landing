@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ipsera.io/sitemap.xml
